@@ -1,7 +1,8 @@
 1. **Every Picture Tells a Story: Generating Sentences from Images**
 
-Summary: This paper investigates methods to generate short descriptive sentences from images. Here they describe a system that can compute a score linking an image to a sentence. This score can be used to attach a descriptive sentence to a given image, or to obtain images that illustrate a given sentence. The score is obtained by comparing an estimate of meaning obtained from the image to one obtained from the sentence. Each estimate of meaning comes from a discriminative procedure that is learned using data. 
-Methodology: There are two applications for methods used here that link text and images: Illustration, where one ﬁnds pictures suggested by text (perhaps to suggest illustrations from a collection); and annotation, where one ﬁnds text annotations for images (perhaps to allow keyword search to ﬁnd more images. 
+**Summary:** This paper investigates methods to generate short descriptive sentences from images. Here they describe a system that can compute a score linking an image to a sentence. This score can be used to attach a descriptive sentence to a given image, or to obtain images that illustrate a given sentence. The score is obtained by comparing an estimate of meaning obtained from the image to one obtained from the sentence. Each estimate of meaning comes from a discriminative procedure that is learned using data. 
+
+**Methodology:** There are two applications for methods used here that link text and images: Illustration, where one ﬁnds pictures suggested by text (perhaps to suggest illustrations from a collection); and annotation, where one ﬁnds text annotations for images (perhaps to allow keyword search to ﬁnd more images. 
 
 The scoring procedure is built around an intermediate representation, which they call the meaning of the image. In eﬀect, image and sentence are each mapped to this intermediate space, and the results are compared; similar meanings result in a high score. The advantage of doing so is that each of these maps can be adjusted discriminatively. While the meaning space could be abstract, in our implementation we use a direct representation of simple sentences as a meaning space. This allows us to exploit distributional semantics ideas to deal with out of vocabulary words. 
 
@@ -14,9 +15,9 @@ Video Captioning: The captioning part consists of two phases: Encoder and Decode
 
 3. **The Use of Video Captioning For Fostering Physical Activity**
 
-Summary: This paper proposes a video captioning framework that aims to describe the activities in a video and estimate a person’s daily physical activity level. Large amounts of training data, deep learning has made a comeback providing breakthroughs on image recognition, and object detection with many applications. Object detection models are used to extract object information and localization from images and videos. The main contribution of this research is proposing a novel video captioning framework. This framework utilizes the Spatio-Temporal information in a video to generate accurate and coherent captions for ﬁlmed physical activities. The captions comprise temporal dynamics of discovered actions that could be used to follow a person’s physical activity in daily life. 
+**Summary: **This paper proposes a video captioning framework that aims to describe the activities in a video and estimate a person’s daily physical activity level. Large amounts of training data, deep learning has made a comeback providing breakthroughs on image recognition, and object detection with many applications. Object detection models are used to extract object information and localization from images and videos. The main contribution of this research is proposing a novel video captioning framework. This framework utilizes the Spatio-Temporal information in a video to generate accurate and coherent captions for ﬁlmed physical activities. The captions comprise temporal dynamics of discovered actions that could be used to follow a person’s physical activity in daily life. 
 
-Methodology: 
+**Methodology: **
 Video Captioning: Recent video captioning techniques often consist of two main parts; an encoder and a decoder. 
 Encoder: This part focuses on detecting multiple events recorded in a video by jointly localizing temporal proposals of interest.
 Decoder: the decoder describes the events in natural language sentences. 
