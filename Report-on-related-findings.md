@@ -15,16 +15,16 @@ Video Captioning: The captioning part consists of two phases: Encoder and Decode
 
 3. **The Use of Video Captioning For Fostering Physical Activity**
 
-**Summary: **This paper proposes a video captioning framework that aims to describe the activities in a video and estimate a person’s daily physical activity level. Large amounts of training data, deep learning has made a comeback providing breakthroughs on image recognition, and object detection with many applications. Object detection models are used to extract object information and localization from images and videos. The main contribution of this research is proposing a novel video captioning framework. This framework utilizes the Spatio-Temporal information in a video to generate accurate and coherent captions for ﬁlmed physical activities. The captions comprise temporal dynamics of discovered actions that could be used to follow a person’s physical activity in daily life. 
+**Summary:** This paper proposes a video captioning framework that aims to describe the activities in a video and estimate a person’s daily physical activity level. Large amounts of training data, deep learning has made a comeback providing breakthroughs on image recognition, and object detection with many applications. Object detection models are used to extract object information and localization from images and videos. The main contribution of this research is proposing a novel video captioning framework. This framework utilizes the Spatio-Temporal information in a video to generate accurate and coherent captions for ﬁlmed physical activities. The captions comprise temporal dynamics of discovered actions that could be used to follow a person’s physical activity in daily life. 
 
-**Methodology: **
+**Methodology:** 
 Video Captioning: Recent video captioning techniques often consist of two main parts; an encoder and a decoder. 
 Encoder: This part focuses on detecting multiple events recorded in a video by jointly localizing temporal proposals of interest.
 Decoder: the decoder describes the events in natural language sentences. 
 
-Temporal Activity Proposals: This task generally provides fundamental tools and applications for action detection. For example, Temporal Action Detection is a tool that focuses on localizing the temporal extent of each action for a detected object.
+**Temporal Activity Proposals:** This task generally provides fundamental tools and applications for action detection. For example, Temporal Action Detection is a tool that focuses on localizing the temporal extent of each action for a detected object.
 
-Object Detection: Object detection is a computer vision task that tends to collect the related tasks to identify objects in an image or video frame by localizing and classifying them accurately. Deep learning is a must to detect objects here.
+**Object Detection:** Object detection is a computer vision task that tends to collect the related tasks to identify objects in an image or video frame by localizing and classifying them accurately. Deep learning is a must to detect objects here.
 
 
 **4. Key Clips and Key Frames Extraction of Videos Based on Deep Learning:** 
